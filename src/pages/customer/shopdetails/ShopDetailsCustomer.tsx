@@ -257,41 +257,6 @@ const ShopDetailsCustomer: React.FC = () => {
               )}
             </div>
           </div>
-
-          {/* Sidebar – Key Highlights & Stats */}
-          {/* <div className="space-y-6">
-            <div className="bg-white rounded-2xl shadow-sm p-6">
-              <h3 className="text-lg font-bold text-gray-800 mb-4">Key Highlights</h3>
-              <div className="space-y-4">
-                {highlights.map((item, idx) => (
-                  <div key={idx} className="flex items-start gap-3">
-                    <item.icon className="h-5 w-5 text-emerald-600 mt-0.5" />
-                    <div>
-                      <p className="text-sm font-medium text-gray-800">{item.label}</p>
-                      <p className="text-sm text-gray-500">{item.value}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="bg-emerald-50 rounded-2xl p-6 border border-emerald-100">
-              <h3 className="text-lg font-bold text-emerald-800 mb-2">Why rent from us?</h3>
-              <ul className="space-y-2 text-sm text-emerald-700">
-                <li>✓ Well-maintained fleet</li>
-                <li>✓ 24/7 roadside assistance</li>
-                <li>✓ Flexible rental plans</li>
-                <li>✓ No hidden charges</li>
-              </ul>
-            </div>
-
-            <div className="bg-white rounded-2xl shadow-sm p-6 text-center">
-              <p className="text-sm text-gray-500">Need help?</p>
-              <a href={`tel:${shop.phone}`} className="text-emerald-600 font-semibold hover:underline">
-                Call Shop
-              </a>
-            </div>
-          </div> */}
         </div>
       </main>
     </div>

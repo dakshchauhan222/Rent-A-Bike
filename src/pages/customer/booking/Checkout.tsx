@@ -419,19 +419,19 @@ const Checkout: React.FC = () => {
                 Booking Summary
               </h2>
               <div className="flex gap-4 pb-4 border-b border-gray-100">
-                <img
+                {/* <img
                   src={
                     bike.images[0] ||
                     "https://via.placeholder.com/80x80?text=Bike"
                   }
                   alt={bike.name}
                   className="w-20 h-20 rounded-lg object-cover"
-                />
+                /> */}
                 <div>
                   <h3 className="font-semibold text-gray-800">{bike.name}</h3>
                   <p className="text-sm text-gray-500">{bike.shop.name}</p>
+                  <MapPin className="h-5 w-3" />
                   <div className="flex items-center gap-1 mt-1 text-xs text-gray-500">
-                    <MapPin className="h-3 w-3" />
                     <span>{bike.shop.address}</span>
                   </div>
                 </div>

@@ -133,7 +133,7 @@ const OwnerDashboard: React.FC = () => {
             </div>
           </Link>
 
-          <Link
+          {/* <Link
             to="/owner/earnings"
             className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all p-5 flex items-center justify-between group"
           >
@@ -144,7 +144,7 @@ const OwnerDashboard: React.FC = () => {
             <div className="bg-emerald-50 rounded-full p-3 group-hover:bg-emerald-100 transition">
               <DollarSign className="h-6 w-6 text-emerald-600" />
             </div>
-          </Link>
+          </Link> */}
         </div>
 
         {/* Shops Section */}
@@ -263,7 +263,7 @@ const OwnerDashboard: React.FC = () => {
         </div>
 
         {/* Optional: Recent Activity or Stats (placeholder) */}
-        <div className="mt-8 bg-white rounded-2xl shadow-md p-6">
+        {/* <div className="mt-8 bg-white rounded-2xl shadow-md p-6">
           <h3 className="text-lg font-semibold text-gray-900 mb-4">
             Recent Activity
           </h3>
@@ -276,7 +276,7 @@ const OwnerDashboard: React.FC = () => {
               </span>
             </div>
           </div>
-        </div>
+        </div> */}
       </div>
     </div>
   );

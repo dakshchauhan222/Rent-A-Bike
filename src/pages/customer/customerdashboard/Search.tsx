@@ -45,9 +45,9 @@ const Search: React.FC<SearchProps> = ({ onSearchResults, onLoading }) => {
         onLoading(false);
         return;
       }
-      if (bikeType !== 'all') {
-        url += `&bikeType=${bikeType}`;
-      }
+      // if (bikeType !== 'all') {
+      //   url += `&bikeType=${bikeType}`;
+      // }
       const response = await axios.get(url);
       onSearchResults(response.data);
     } catch (err) {
@@ -88,7 +88,7 @@ const Search: React.FC<SearchProps> = ({ onSearchResults, onLoading }) => {
         </div>
 
         {/* Bike Type */}
-        <div className="md:col-span-4">
+        {/* <div className="md:col-span-4">
           <label className="block text-sm font-medium text-gray-700 mb-1">
             Bike Type (optional)
           </label>
@@ -101,7 +101,7 @@ const Search: React.FC<SearchProps> = ({ onSearchResults, onLoading }) => {
             <option value="bike">Bike</option>
             <option value="scooter">Scooter</option>
           </select>
-        </div>
+        </div> */}
 
         {/* Search Button */}
         <div className="md:col-span-2">

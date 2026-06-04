@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
-import SearchModal from "../../../utils/SearchModel";
+// import SearchModal from "../../../utils/SearchModel";
 
 const Navbar = () => {
   const navigate = useNavigate();
@@ -17,10 +17,10 @@ const Navbar = () => {
   // console.log("Customer ID in Navbar:", customerId);
 
   const [profileDropdown, setProfileDropdown] = useState(false);
-  const [isSearchModalOpen, setIsSearchModalOpen] = useState(false);
+  // const [isSearchModalOpen, setIsSearchModalOpen] = useState(false);
 
-  const openSearchModal = () => setIsSearchModalOpen(true);
-  const closeSearchModal = () => setIsSearchModalOpen(false);
+  // const openSearchModal = () => setIsSearchModalOpen(true);
+  // const closeSearchModal = () => setIsSearchModalOpen(false);
 
   const handleLogout = async () => {
     localStorage.removeItem("token");
@@ -53,12 +53,12 @@ const Navbar = () => {
                 <Bookmark className="h-4 w-4" /> My Bookings
               </a>
               {/* Search button opens modal */}
-              <button
+              {/* <button
                 onClick={openSearchModal}
                 className="flex items-center gap-1 text-gray-700 hover:text-emerald-600 transition font-medium"
               >
                 <Search className="h-4 w-4" /> Search
-              </button>
+              </button> */}
             </div>
 
             <div className="relative hidden md:block">
@@ -74,12 +74,12 @@ const Navbar = () => {
 
               {profileDropdown && (
                 <div className="absolute right-0 mt-2 w-48 bg-white rounded-xl shadow-lg border border-gray-200 py-2 z-50">
-                  <Link
+                  {/* <Link
                     to="/"
                     className="flex items-center gap-2 px-4 py-2 text-gray-700 hover:bg-emerald-50 transition"
                   >
                     <User className="h-4 w-4" /> Profile
-                  </Link>
+                  </Link> */}
                   <Link
                     onClick={handleLogout}
                     to="/"
@@ -95,7 +95,7 @@ const Navbar = () => {
       </nav>
 
       {/* Search Modal */}
-      <SearchModal isOpen={isSearchModalOpen} onClose={closeSearchModal} />
+      {/* <SearchModal isOpen={isSearchModalOpen} onClose={closeSearchModal} /> */}
     </>
   );
 };
